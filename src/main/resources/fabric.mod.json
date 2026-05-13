@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "currents-of-change",
+	"version": "${0.1}",
+	"name": "Currents of Change",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Jin Park, Jasmine Wong, Seoyoon Jeong"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/currents-of-change/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.jin.modid.CurrentsOfChange"
+		],
+		"client": [
+			"com.jin.modid.client.CurrentsOfChangeClient"
+		]
+	},
+	"mixins": [
+		"currents-of-change.mixins.json",
+		{
+			"config": "currents-of-change.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
